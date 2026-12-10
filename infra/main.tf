@@ -28,3 +28,25 @@ resource "aws_s3_bucket_public_access_block" "frontend" {
   ignore_public_acls      = true
   restrict_public_buckets = true
 }
+
+# Maps each root frontend file to its browser MIME type so S3/CloudFront serves HTML, CSS, and JS properly.
+locals {
+  frontend_files = {
+    "index.html" = "text/html"
+    "style.css"  = "text/css"
+    "app.js"     = "application/javascript"
+    "events.js"  = "application/javascript"
+    "utils.js"   = "application/javascript"
+  }
+}
+
+# Uploads each frontend file from the repo root into our S3 bucket and re-uploads whenever its MD5 hash changes.
+resource "aws_s3_object" "frontend_files" {
+  for_each = local.frontend_files
+
+  bucket       = aws_s3_bucket.frontend.id
+  key          = each.key
+  source       = "${path.module}/../${each.key}"
+  content_type = each.value
+  etag         = filemd5("${path.module}/../${each.key}")
+}
