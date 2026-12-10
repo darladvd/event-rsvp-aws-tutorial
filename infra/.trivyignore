@@ -1,0 +1,41 @@
+# trivy:ignore:AWS-0089 - Free-tier tutorial: access logging bucket omitted to avoid extra S3 bucket overhead
+AWS-0089
+
+# trivy:ignore:AWS-0090 - Free-tier tutorial: S3 versioning omitted because static frontend source files are tracked in Git
+AWS-0090
+
+# trivy:ignore:AWS-0132 - Free-tier tutorial: default AWS-managed SSE-S3 encryption used instead of a paid ($1/mo) KMS CMK
+AWS-0132
+
+# trivy:ignore:AWS-0010 - Free-tier tutorial: CloudFront access logging omitted to avoid creating a separate S3 logs bucket
+AWS-0010
+
+# trivy:ignore:AWS-0011 - Free-tier tutorial: AWS WAF omitted because a Web ACL costs ~$5+/month outside the AWS Free Tier
+AWS-0011
+
+# trivy:ignore:AWS-0024 - Free-tier tutorial: DynamoDB Point-in-Time Recovery (PITR) omitted to avoid continuous backup charges
+AWS-0024
+
+# trivy:ignore:AWS-0025 - Free-tier tutorial: AWS-owned/managed encryption key used instead of a paid ($1/mo) KMS CMK
+AWS-0025
+
+# trivy:ignore:AWS-0077 - Free-tier tutorial: automated backup retention disabled (0 days) so destroy/recreate stays instant and free
+AWS-0077
+
+# trivy:ignore:AWS-0133 - Free-tier tutorial: Performance Insights disabled because db.t3.micro does not support free Performance Insights
+AWS-0133
+
+# trivy:ignore:AWS-0176 - Free-tier tutorial: standard MySQL username/password auth used to match the tutorial's mysql2 connection code
+AWS-0176
+
+# trivy:ignore:AWS-0177 - Free-tier tutorial: deletion protection disabled so students can tear down infrastructure cleanly
+AWS-0177
+
+# trivy:ignore:AWS-0180 - Free-tier tutorial: RDS publicly accessible so non-VPC Lambda and local SQL seeding can connect without a paid NAT Gateway
+AWS-0180
+
+# trivy:ignore:AWS-0066 - Free-tier tutorial: AWS X-Ray active tracing omitted to stay within free-tier CloudWatch/X-Ray limits
+AWS-0066
+
+# trivy:ignore:AWS-0001 - Free-tier tutorial: API Gateway stage access logging omitted to avoid CloudWatch Logs ingestion charges
+AWS-0001

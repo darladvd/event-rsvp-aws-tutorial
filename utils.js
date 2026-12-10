@@ -1,5 +1,6 @@
-// Base URL of your AWS API Gateway endpoint.
-const API_BASE_URL = ''; // Change this to match your own API Gateway URL
+// Base URL of your AWS API Gateway endpoint (e.g. 'https://HASH.execute-api.YOUR_REGION.amazonaws.com').
+const API_BASE_URL = ''; // Replace '' with your own API Gateway URL from `terraform output api_gateway_url`
+
 
 /* Converts a date string (e.g. 2025-11-07T00:00:00Z)
   into a readable format like “Friday, November 7, 2025”.

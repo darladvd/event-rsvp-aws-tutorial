@@ -1,0 +1,29 @@
+{
+  "name": "event-rsvp-infra-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.28.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.28.0",
+  "type": "module",
+  "devDependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1187.0",
+    "@aws-sdk/client-lambda": "^3.1187.0",
+    "@aws-sdk/client-rds": "^3.1187.0",
+    "@aws-sdk/client-s3": "^3.1187.0",
+    "mysql2": "^3.26.3",
+    "vitest": "^5.1.2"
+  }
+}
