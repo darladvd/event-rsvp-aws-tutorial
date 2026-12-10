@@ -15,3 +15,22 @@ output "dynamodb_table_name" {
   description = "Name of the DynamoDB table storing RSVP counts and records"
   value       = aws_dynamodb_table.rsvp_counts.name
 }
+
+# Prints the RDS instance identifier used in AWS CLI/SDK checks.
+output "rds_identifier" {
+  description = "RDS MySQL DB instance identifier"
+  value       = aws_db_instance.events.identifier
+}
+
+# Prints the RDS MySQL hostname and port (e.g., host:3306).
+output "rds_endpoint" {
+  description = "RDS MySQL connection endpoint (host:port)"
+  value       = aws_db_instance.events.endpoint
+}
+
+# Prints the initial MySQL database name created inside RDS.
+output "rds_db_name" {
+  description = "Initial MySQL database name"
+  value       = aws_db_instance.events.db_name
+}
+

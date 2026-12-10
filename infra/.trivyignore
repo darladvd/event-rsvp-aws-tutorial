@@ -19,3 +19,17 @@ AWS-0024
 # trivy:ignore:AWS-0025 - Free-tier tutorial: AWS-owned/managed encryption key used instead of a paid ($1/mo) KMS CMK
 AWS-0025
 
+# trivy:ignore:AWS-0077 - Free-tier tutorial: automated backup retention disabled (0 days) so destroy/recreate stays instant and free
+AWS-0077
+
+# trivy:ignore:AWS-0133 - Free-tier tutorial: Performance Insights disabled because db.t3.micro does not support free Performance Insights
+AWS-0133
+
+# trivy:ignore:AWS-0176 - Free-tier tutorial: standard MySQL username/password auth used to match the tutorial's mysql2 connection code
+AWS-0176
+
+# trivy:ignore:AWS-0177 - Free-tier tutorial: deletion protection disabled so students can tear down infrastructure cleanly
+AWS-0177
+
+# trivy:ignore:AWS-0180 - Free-tier tutorial: RDS publicly accessible so non-VPC Lambda and local SQL seeding can connect without a paid NAT Gateway
+AWS-0180
