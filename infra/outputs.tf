@@ -39,3 +39,10 @@ output "lambda_function_name" {
   description = "Name of the backend API Lambda function"
   value       = aws_lambda_function.api.function_name
 }
+
+# Prints the live HTTPS base URL of our API Gateway HTTP API for utils.js and Vitest integration tests.
+output "api_gateway_url" {
+  description = "Public HTTPS invoke URL for the API Gateway HTTP API"
+  value       = aws_apigatewayv2_api.http.api_endpoint
+}
+

@@ -37,3 +37,5 @@ AWS-0180
 # trivy:ignore:AWS-0066 - Free-tier tutorial: AWS X-Ray active tracing omitted to stay within free-tier CloudWatch/X-Ray limits
 AWS-0066
 
+# trivy:ignore:AWS-0001 - Free-tier tutorial: API Gateway stage access logging omitted to avoid CloudWatch Logs ingestion charges
+AWS-0001
