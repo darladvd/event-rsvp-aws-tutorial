@@ -1,3 +1,3 @@
 # Session Log
-- **Current Step:** Step 9 Complete — Added student-friendly `infra/README.md` and restored `API_BASE_URL` placeholder comment in `utils.js`.
-- **Next Step:** Run `terraform destroy -auto-approve` inside `infra/` to tear down all AWS resources cleanly.
+- **Current Step:** Project Complete — Full-stack AWS Event RSVP app provisioned via Terraform (`0` Trivy findings), verified with `20/20` Vitest checks and live browser testing, documented in `infra/README.md`, and cleanly torn down (`28 destroyed`).
+- **Next Step:** Fork upstream repo and open a Pull Request from `v2_terraform` if sharing with Darla's tutorial community.
