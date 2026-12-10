@@ -1,0 +1,8 @@
+# trivy:ignore:AWS-0089 - Free-tier tutorial: access logging bucket omitted to avoid extra S3 bucket overhead
+AWS-0089
+
+# trivy:ignore:AWS-0090 - Free-tier tutorial: S3 versioning omitted because static frontend source files are tracked in Git
+AWS-0090
+
+# trivy:ignore:AWS-0132 - Free-tier tutorial: default AWS-managed SSE-S3 encryption used instead of a paid ($1/mo) KMS CMK
+AWS-0132
