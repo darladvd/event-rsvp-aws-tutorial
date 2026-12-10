@@ -10,3 +10,8 @@ output "cloudfront_domain_name" {
   value       = aws_cloudfront_distribution.frontend.domain_name
 }
 
+# Prints the DynamoDB table name used by our Lambda function to read and write RSVP counts.
+output "dynamodb_table_name" {
+  description = "Name of the DynamoDB table storing RSVP counts and records"
+  value       = aws_dynamodb_table.rsvp_counts.name
+}

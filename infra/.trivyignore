@@ -12,3 +12,10 @@ AWS-0010
 
 # trivy:ignore:AWS-0011 - Free-tier tutorial: AWS WAF omitted because a Web ACL costs ~$5+/month outside the AWS Free Tier
 AWS-0011
+
+# trivy:ignore:AWS-0024 - Free-tier tutorial: DynamoDB Point-in-Time Recovery (PITR) omitted to avoid continuous backup charges
+AWS-0024
+
+# trivy:ignore:AWS-0025 - Free-tier tutorial: AWS-owned/managed encryption key used instead of a paid ($1/mo) KMS CMK
+AWS-0025
+
