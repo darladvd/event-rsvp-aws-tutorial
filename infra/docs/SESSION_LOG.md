@@ -1,3 +1,3 @@
 # Session Log
-- **Current Step:** Step 2 Complete — Added `infra/outputs.tf` and uploaded the 5 static frontend files to `event-rsvp-frontend-1936e9e6` via `aws_s3_object` (`0` Trivy misconfigurations); verified in AWS Console.
-- **Next Step:** Step 2B — Set up Vitest inside `infra/` and run unit/smoke tests verifying the S3 bucket, public access block, and uploaded frontend MIME types.
+- **Current Step:** Step 2B Complete — Configured Vitest (`v5.1.2`) + `@aws-sdk/client-s3` inside `infra/` with `pnpm`; all 7 S3 infrastructure tests passing.
+- **Next Step:** Step 3 (TDD) — Write failing `infra/tests/cloudfront.test.ts`, then provision CloudFront distribution + Origin Access Control (OAC) + S3 bucket policy.
