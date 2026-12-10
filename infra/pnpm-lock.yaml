@@ -188,6 +188,9 @@ importers:
       '@aws-sdk/client-dynamodb':
         specifier: ^3.1187.0
         version: 3.1187.0
+      '@aws-sdk/client-lambda':
+        specifier: ^3.1187.0
+        version: 3.1187.0
       '@aws-sdk/client-rds':
         specifier: ^3.1187.0
         version: 3.1187.0
@@ -209,6 +212,10 @@ packages:
 
   '@aws-sdk/client-dynamodb@3.1187.0':
     resolution: {integrity: sha512-ysvQfjOUxeeM/4dsSViyUNXpTGkWVCoPDqIgBa82LGztfwqvweQkNiBPNjT2PeCs0F3LS9yffNB8L3By2OLrBQ==}
+    engines: {node: '>=20.0.0'}
+
+  '@aws-sdk/client-lambda@3.1187.0':
+    resolution: {integrity: sha512-yOdrwxCGligmCfObxXmzh3uCeL31no7IJiSCTSs76WaWwdG3Zo1NUlyKemEsWkPEn+rzX8cMjJHxYMcXfHWkRg==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/client-rds@3.1187.0':
@@ -783,6 +790,17 @@ snapshots:
       '@aws-sdk/credential-provider-node': 3.972.101
       '@aws-sdk/dynamodb-codec': 3.973.63
       '@aws-sdk/middleware-endpoint-discovery': 3.972.41
+      '@aws-sdk/types': 3.975.2
+      '@smithy/core': 3.42.0
+      '@smithy/fetch-http-handler': 5.8.1
+      '@smithy/node-http-handler': 4.14.2
+      '@smithy/types': 4.21.0
+      tslib: 2.9.1
+
+  '@aws-sdk/client-lambda@3.1187.0':
+    dependencies:
+      '@aws-sdk/core': 3.981.3
+      '@aws-sdk/credential-provider-node': 3.972.101
       '@aws-sdk/types': 3.975.2
       '@smithy/core': 3.42.0
       '@smithy/fetch-http-handler': 5.8.1

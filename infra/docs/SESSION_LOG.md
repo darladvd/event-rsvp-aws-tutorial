@@ -1,3 +1,4 @@
 # Session Log
-- **Current Step:** Step 5B Complete — Seeded `events_db.events` with the 3 sample Manila events via `infra/scripts/seed-db.mjs`; all 14 Vitest checks passing.
-- **Next Step:** Step 6 (TDD) — Write failing `infra/tests/lambda.test.ts`, then provision IAM execution role + policies and the Node.js Lambda function (`infra/lambda.tf`).
+- **Current Step:** Step 6 Complete — Provisioned IAM execution role (`event-rsvp-lambda-role`), least-privilege DynamoDB policy, and Node.js 22.x Lambda function (`event-rsvp-api`); all 17 Vitest checks passing (`0` Trivy misconfigurations).
+- **Next Step:** Step 7 (TDD) — Write failing `infra/tests/apigateway.test.ts`, then provision API Gateway HTTP API (`infra/apigateway.tf`) with routes and CORS.
+

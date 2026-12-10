@@ -33,3 +33,7 @@ AWS-0177
 
 # trivy:ignore:AWS-0180 - Free-tier tutorial: RDS publicly accessible so non-VPC Lambda and local SQL seeding can connect without a paid NAT Gateway
 AWS-0180
+
+# trivy:ignore:AWS-0066 - Free-tier tutorial: AWS X-Ray active tracing omitted to stay within free-tier CloudWatch/X-Ray limits
+AWS-0066
+

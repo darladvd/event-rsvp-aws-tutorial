@@ -20,6 +20,7 @@
   "type": "module",
   "devDependencies": {
     "@aws-sdk/client-dynamodb": "^3.1187.0",
+    "@aws-sdk/client-lambda": "^3.1187.0",
     "@aws-sdk/client-rds": "^3.1187.0",
     "@aws-sdk/client-s3": "^3.1187.0",
     "mysql2": "^3.26.3",

@@ -8,10 +8,15 @@ terraform {
       source  = "hashicorp/aws"
       version = "~> 6.0"
     }
-    # Generates unique random suffixes for resources like S3 buckets that require globally unique names.
+    # Generates unique random suffixes and database passwords without hardcoding secrets.
     random = {
       source  = "hashicorp/random"
       version = "~> 3.6"
+    }
+    # Packages our Node.js backend code and node_modules into a deployment .zip file for AWS Lambda.
+    archive = {
+      source  = "hashicorp/archive"
+      version = "~> 2.7"
     }
   }
 }

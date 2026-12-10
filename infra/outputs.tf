@@ -34,3 +34,8 @@ output "rds_db_name" {
   value       = aws_db_instance.events.db_name
 }
 
+# Prints the deployed AWS Lambda function name used by API Gateway and Vitest smoke tests.
+output "lambda_function_name" {
+  description = "Name of the backend API Lambda function"
+  value       = aws_lambda_function.api.function_name
+}
