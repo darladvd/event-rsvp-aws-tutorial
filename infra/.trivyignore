@@ -6,3 +6,9 @@ AWS-0090
 
 # trivy:ignore:AWS-0132 - Free-tier tutorial: default AWS-managed SSE-S3 encryption used instead of a paid ($1/mo) KMS CMK
 AWS-0132
+
+# trivy:ignore:AWS-0010 - Free-tier tutorial: CloudFront access logging omitted to avoid creating a separate S3 logs bucket
+AWS-0010
+
+# trivy:ignore:AWS-0011 - Free-tier tutorial: AWS WAF omitted because a Web ACL costs ~$5+/month outside the AWS Free Tier
+AWS-0011
